@@ -1,0 +1,22 @@
+package Introducao;
+
+public class Caneta {
+	
+	//Caracteristicas -> Atributos
+	
+	String cor;
+	double ponta;
+	int carga;
+	boolean tampada;
+	
+	// Comportamentos -> Métodos
+	
+	public void tampar()
+	{
+		if (this.tampada == true)
+			System.out.println("Erro...");
+		else
+			this.tampada = true;
+	}
+	
+}
