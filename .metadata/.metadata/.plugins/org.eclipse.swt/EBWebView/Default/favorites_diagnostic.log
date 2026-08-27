@@ -112,3 +112,12 @@
 2026-06-18 22:19:05.018: [INFO] OnDoneLoading sync enabled: 0
 2026-06-18 22:19:45.043: [INFO] OnDoneLoading sync enabled: 0
 2026-06-18 22:25:01.179: [INFO] OnDoneLoading sync enabled: 0
+2026-08-27 00:02:46.239: [INFO] CurrentProfilePath: C:\Users\Aluno\Desktop\FlpGms\.metadata\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-27 00:02:46.239: [INFO] Profiles total count: 1
+2026-08-27 00:02:46.271: [INFO] Profile: name=Perfil 1 path=C:\Users\Aluno\Desktop\FlpGms\.metadata\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-05-28T22:32:21.606Z
+2026-08-27 00:02:46.271: [INFO] LastUsedProfileDir: C:\Users\Aluno\Desktop\FlpGms\.metadata\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-27 00:02:46.271: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\Aluno\Desktop\FlpGms\.metadata\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-05-28T22:32:21.606Z
+2026-08-27 00:02:46.271: [INFO] OnDoneLoading sync enabled: 0
+2026-08-27 00:02:46.271: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-08-27 00:02:46.271: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-08-27 00:02:46.271: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

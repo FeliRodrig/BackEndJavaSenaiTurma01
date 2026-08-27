@@ -87,7 +87,6 @@ INDEX VERSION 1.134+C:\Users\Aluno\Desktop\FlpGms\.metadata\.metadata\.plugins\o
 1373505373.index
 125922314.index
 4115314781.index
-525264009.index
 383459302.index
 777078280.index
 421548930.index

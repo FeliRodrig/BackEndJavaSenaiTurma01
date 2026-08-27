@@ -26,7 +26,7 @@ public class UsuarioService {
 	}
 	
 	// Client == DB data // User == Front end input
-	public Optional<UsuarioLogin> login (Optional<UsuarioLogin>Usuario){
+	public Optional<UsuarioLogin> logar (Optional<UsuarioLogin>Usuario){
 		BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
 		Optional<Usuario> usuario = repository.findByUsuario(Usuario.get().getUsuario());
 		
